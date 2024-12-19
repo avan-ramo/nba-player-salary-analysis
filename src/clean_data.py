@@ -62,12 +62,12 @@ def process_all_seasons(start_year, end_year):
 
 
 def merge_with_salaries(start_year, end_year):
+
+    team_mapping = get_team_mapping()
+    
     for year in range(start_year, end_year + 1):
         print(f"Merging stats with salaries for season {year-1}-{year}...")
         try:
-            # Retrieve the team mapping from the utils
-            team_mapping = get_team_mapping()
-
             merged_stats_file = os.path.join(PROCESSED_DATA_PATH, f"nba_merged_stats_{year-1}-{year}.csv")
             salary_file = os.path.join(RAW_DATA_PATH, f"nba_player_salaries_{year-1}-{year}.csv")
             output_file = os.path.join(PROCESSED_DATA_PATH, f"nba_final_stats_with_salaries_{year-1}-{year}.csv")
@@ -95,16 +95,29 @@ def merge_with_salaries(start_year, end_year):
             # Create a DataFrame for matched players
             matched_df = pd.DataFrame(matched_players, columns=['Stats_Player', 'Matched_Player', 'Team'])
 
-            # Merge and save final dataset
+            # Merge datasets
             stats_df = stats_df.merge(matched_df, left_on='Player', right_on='Stats_Player')
             merged_df = stats_df.merge(salary_df, left_on='Matched_Player', right_on='Player', how='inner')
 
+            # Drop unnecessary columns
+            columns_to_drop = ['Player_x', 'Team_x', 'Team_y', 'Team', 'Player_y', 'Stats_Player', 'RK']
+            merged_df.drop(columns=columns_to_drop, inplace=True)
+
+            # Reorder and rename columns
+            column_order = ['Matched_Player', 'TEAM', 'Salary'] + [
+                col for col in merged_df.columns if col not in ['Matched_Player', 'TEAM', 'Salary']
+            ]
+            merged_df = merged_df[column_order]
+            merged_df.rename(columns={'Matched_Player': 'Player', 'TEAM': 'Team'}, inplace=True)
+
+            # Save the final dataset
             merged_df.to_csv(output_file, index=False)
             print(f"Merged file saved to {output_file}")
         except FileNotFoundError as err:
             print(f"File not found for season {year-1}-{year}: {err}")
         except Exception as err:
             print(f"Error while merging stats with salaries for season {year-1}-{year}: {err}")
+
 
 
 

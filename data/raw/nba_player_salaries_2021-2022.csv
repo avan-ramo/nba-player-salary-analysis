@@ -1,0 +1,498 @@
+RK,NAME,TEAM,SALARY
+1,Stephen Curry,Golden State Warriors,45780966.0
+2,James Harden,Philadelphia 76ers,44310840.0
+3,John Wall,Houston Rockets,44310840.0
+4,Russell Westbrook,Los Angeles Lakers,44211146.0
+5,Kevin Durant,Brooklyn Nets,42018900.0
+6,LeBron James,Los Angeles Lakers,41180544.0
+7,Giannis Antetokounmpo,Milwaukee Bucks,39344970.0
+8,Damian Lillard,Portland Trail Blazers,39344900.0
+9,Kawhi Leonard,LA Clippers,39344900.0
+10,Paul George,LA Clippers,39344900.0
+11,Klay Thompson,Golden State Warriors,37980720.0
+12,Jimmy Butler,Miami Heat,36016200.0
+13,Tobias Harris,Philadelphia 76ers,35995950.0
+14,Khris Middleton,Milwaukee Bucks,35500000.0
+15,Anthony Davis,Los Angeles Lakers,35361360.0
+16,Rudy Gobert,Utah Jazz,35344828.0
+17,Kyrie Irving,Brooklyn Nets,35328700.0
+18,Bradley Beal,Washington Wizards,33724200.0
+19,Ben Simmons,Brooklyn Nets,33003936.0
+20,Pascal Siakam,Toronto Raptors,33003936.0
+21,Jrue Holiday,Milwaukee Bucks,32413333.0
+22,Devin Booker,Phoenix Suns,31650600.0
+23,Karl-Anthony Towns,Minnesota Timberwolves,31650600.0
+24,Kristaps Porzingis,Washington Wizards,31650600.0
+25,Joel Embiid,Philadelphia 76ers,31579390.0
+26,Andrew Wiggins,Golden State Warriors,31579390.0
+27,Nikola Jokic,Denver Nuggets,31579390.0
+28,Kevin Love,Cleveland Cavaliers,31258256.0
+29,CJ McCollum,New Orleans Pelicans,30864198.0
+30,D'Angelo Russell,Minnesota Timberwolves,30013500.0
+31,Chris Paul,Phoenix Suns,30000000.0
+32,Gordon Hayward,Charlotte Hornets,29925000.0
+33,Jamal Murray,Denver Nuggets,29467800.0
+34,Brandon Ingram,New Orleans Pelicans,29467800.0
+35,De'Aaron Fox,Sacramento Kings,28103550.0
+36,Bam Adebayo,Miami Heat,28103500.0
+37,Donovan Mitchell,Utah Jazz,28103500.0
+38,Jayson Tatum,Boston Celtics,28103500.0
+39,Al Horford,Boston Celtics,27000000.0
+40,Kyle Lowry,Miami Heat,26894128.0
+41,Jaylen Brown,Boston Celtics,26758928.0
+42,DeMar DeRozan,Chicago Bulls,26000000.0
+43,Draymond Green,Golden State Warriors,24026712.0
+44,Nikola Vucevic,Chicago Bulls,24000000.0
+45,John Collins,Atlanta Hawks,23000000.0
+46,Buddy Hield,Indiana Pacers,22768890.0
+47,Julius Randle,New York Knicks,21780000.0
+48,Malcolm Brogdon,Indiana Pacers,21700000.0
+49,Tim Hardaway Jr.,Dallas Mavericks,21308816.0
+50,Mike Conley,Utah Jazz,21000000.0
+51,Gary Harris,Orlando Magic,20482143.0
+52,Danilo Gallinari,Atlanta Hawks,20475000.0
+53,Harrison Barnes,Sacramento Kings,20284091.0
+54,Jerami Grant,Detroit Pistons,20002500.0
+55,Jarrett Allen,Cleveland Cavaliers,20000000.0
+56,Domantas Sabonis,Sacramento Kings,19800000.0
+57,Fred VanVleet,Toronto Raptors,19675926.0
+58,Zach LaVine,Chicago Bulls,19500000.0
+59,Bojan Bogdanovic,Utah Jazz,18700000.0
+60,Lonzo Ball,Chicago Bulls,18604651.0
+61,Clint Capela,Atlanta Hawks,18603448.0
+62,Eric Gordon,Houston Rockets,18218818.0
+63,Eric Bledsoe,LA Clippers,18125000.0
+64,Myles Turner,Indiana Pacers,18000000.0
+65,Bogdan Bogdanovic,Atlanta Hawks,18000000.0
+66,Terry Rozier,Charlotte Hornets,17905263.0
+67,Ricky Rubio,Cleveland Cavaliers,17800000.0
+68,Caris LeVert,Cleveland Cavaliers,17500000.0
+69,Jonathan Isaac,Orlando Magic,17400000.0
+70,Joe Harris,Brooklyn Nets,17357143.0
+71,Spencer Dinwiddie,Dallas Mavericks,17142857.0
+72,Steven Adams,Memphis Grizzlies,17073171.0
+73,Evan Fournier,New York Knicks,17000000.0
+74,Markelle Fultz,Orlando Magic,16500000.0
+75,Aaron Gordon,Denver Nuggets,16409091.0
+76,OG Anunoby,Toronto Raptors,16071429.0
+77,Davis Bertans,Dallas Mavericks,16000000.0
+78,Gary Trent Jr.,Toronto Raptors,16000000.0
+79,Lauri Markkanen,Cleveland Cavaliers,15690909.0
+80,Duncan Robinson,Miami Heat,15650000.0
+81,Marcus Morris Sr.,LA Clippers,15627907.0
+82,Will Barton,Denver Nuggets,15625000.0
+83,Norman Powell,LA Clippers,15517241.0
+84,Dejounte Murray,San Antonio Spurs,15428880.0
+85,Derrick White,Boston Celtics,15178571.0
+86,Malik Beasley,Minnesota Timberwolves,14491964.0
+87,Marcus Smart,Boston Celtics,14339285.0
+88,Patrick Beverley,Minnesota Timberwolves,14320988.0
+89,Thaddeus Young,Toronto Raptors,14190000.0
+90,Jonas Valanciunas,New Orleans Pelicans,14000000.0
+91,Doug McDermott,San Antonio Spurs,13750000.0
+92,Christian Wood,Houston Rockets,13666667.0
+93,Derrick Rose,New York Knicks,13445120.0
+94,Luke Kennard,LA Clippers,13347727.0
+95,Brook Lopez,Milwaukee Bucks,13302325.0
+96,Kentavious Caldwell-Pope,Washington Wizards,13038862.0
+97,Joe Ingles,Utah Jazz,13036364.0
+98,Kyle Kuzma,Washington Wizards,13000000.0
+99,Taurean Prince,Minnesota Timberwolves,13000000.0
+100,Robert Covington,LA Clippers,12975471.0
+101,T.J. Warren,New York Knicks,12690000.0
+102,Deandre Ayton,Phoenix Suns,12632950.0
+103,Terrence Ross,Orlando Magic,12500000.0
+104,Jordan Clarkson,Utah Jazz,12420000.0
+105,Dillon Brooks,Memphis Grizzlies,12200000.0
+106,Kelly Olynyk,Detroit Pistons,12195122.0
+107,Jusuf Nurkic,Portland Trail Blazers,12000000.0
+108,Kelly Oubre Jr.,Charlotte Hornets,12000000.0
+109,Josh Hart,Portland Trail Blazers,12000000.0
+110,Josh Richardson,San Antonio Spurs,11615328.0
+111,Marvin Bagley III,Detroit Pistons,11312114.0
+112,Dwight Powell,Dallas Mavericks,11080125.0
+113,Devonte' Graham,New Orleans Pelicans,11000000.0
+114,Zion Williamson,New Orleans Pelicans,10733400.0
+115,Larry Nance Jr.,New Orleans Pelicans,10690909.0
+116,Jeremy Lamb,Sacramento Kings,10500000.0
+117,Richaun Holmes,Sacramento Kings,10384500.0
+118,Reggie Jackson,LA Clippers,10384500.0
+119,Anthony Edwards,Minnesota Timberwolves,10245480.0
+120,Luka Doncic,Dallas Mavericks,10174391.0
+121,Cade Cunningham,Detroit Pistons,10050120.0
+122,Tomas Satoransky,Washington Wizards,10000000.0
+123,Danny Green,Philadelphia 76ers,10000000.0
+124,Kyle Anderson,Memphis Grizzlies,9937150.0
+125,Montrezl Harrell,Charlotte Hornets,9720900.0
+126,Jae Crowder,Phoenix Suns,9720900.0
+127,Serge Ibaka,Milwaukee Bucks,9720900.0
+128,Derrick Jones Jr.,Chicago Bulls,9720900.0
+129,Derrick Favors,Oklahoma City Thunder,9720900.0
+130,Ja Morant,Memphis Grizzlies,9603360.0
+131,Alec Burks,New York Knicks,9536000.0
+132,Reggie Bullock Jr.,Dallas Mavericks,9536000.0
+133,Talen Horton-Tucker,Los Angeles Lakers,9500000.0
+134,Mason Plumlee,Charlotte Hornets,9248333.0
+135,Jaren Jackson Jr.,Memphis Grizzlies,9180560.0
+136,James Wiseman,Indiana Pacers,9166800.0
+137,Jalen Green,Houston Rockets,8992200.0
+138,Maxi Kleber,Dallas Mavericks,8975000.0
+139,De'Anthony Melton,Memphis Grizzlies,8805976.0
+140,Royce O'Neale,Utah Jazz,8800000.0
+141,Jakob Poeltl,San Antonio Spurs,8750000.0
+142,Kemba Walker,New York Knicks,8729020.0
+143,Thomas Bryant,Washington Wizards,8666667.0
+144,Alex Caruso,Chicago Bulls,8650651.0
+145,RJ Barrett,New York Knicks,8623920.0
+146,Delon Wright,Atlanta Hawks,8526316.0
+147,Dario Saric,Denver Nuggets,8510000.0
+148,Monte Morris,Denver Nuggets,8449074.0
+149,Tyus Jones,Memphis Grizzlies,8376286.0
+150,Trae Young,Atlanta Hawks,8326471.0
+151,Daniel Theis,Boston Celtics,8280351.0
+152,LaMelo Ball,Charlotte Hornets,8231760.0
+153,Seth Curry,Brooklyn Nets,8207518.0
+154,JaMychal Green,Denver Nuggets,8200000.0
+155,Cedi Osman,Cleveland Cavaliers,8133334.0
+156,Evan Mobley,Cleveland Cavaliers,8075160.0
+157,Nerlens Noel,New York Knicks,8000000.0
+158,De'Andre Hunter,Atlanta Hawks,7775400.0
+159,Mo Bamba,Orlando Magic,7568743.0
+160,Ivica Zubac,LA Clippers,7518518.0
+161,T.J. McConnell,Indiana Pacers,7500000.0
+162,Patrick Williams,Chicago Bulls,7422000.0
+163,Aron Baynes,Toronto Raptors,7350000.0
+164,Scottie Barnes,Toronto Raptors,7280520.0
+165,Darius Garland,Cleveland Cavaliers,7040880.0
+166,Chris Boucher,Toronto Raptors,7020000.0
+167,Zach Collins,San Antonio Spurs,7000000.0
+168,P.J. Tucker,Miami Heat,7000000.0
+169,Wendell Carter Jr.,Orlando Magic,6920027.0
+170,Juancho Hernangomez,Utah Jazz,6907815.0
+171,Isaac Okoro,Cleveland Cavaliers,6720720.0
+172,Jalen Suggs,Orlando Magic,6593040.0
+173,Cameron Payne,Phoenix Suns,6500000.0
+174,Collin Sexton,Cleveland Cavaliers,6439671.0
+175,Jarrett Culver,Memphis Grizzlies,6395160.0
+176,Khem Birch,Toronto Raptors,6350000.0
+177,Onyeka Okongwu,Atlanta Hawks,6104280.0
+178,Justin Holiday,Sacramento Kings,6006420.0
+179,Josh Giddey,Oklahoma City Thunder,5988000.0
+180,Dennis Schroder,Houston Rockets,5890000.0
+181,Patty Mills,Brooklyn Nets,5890000.0
+182,Rudy Gay,Utah Jazz,5890000.0
+183,Kevin Knox II,Atlanta Hawks,5845979.0
+184,Coby White,Chicago Bulls,5837760.0
+185,Killian Hayes,Detroit Pistons,5572680.0
+186,Mikal Bridges,Phoenix Suns,5557725.0
+187,Shai Gilgeous-Alexander,Oklahoma City Thunder,5495532.0
+188,Jonathan Kuminga,Golden State Warriors,5466360.0
+189,Miles Bridges,Charlotte Hornets,5421493.0
+190,Jaxson Hayes,New Orleans Pelicans,5348280.0
+191,Pat Connaughton,Milwaukee Bucks,5333334.0
+192,Michael Porter Jr.,Denver Nuggets,5258735.0
+193,Hamidou Diallo,Detroit Pistons,5200000.0
+194,Kevon Looney,Golden State Warriors,5178572.0
+195,Troy Brown Jr.,Chicago Bulls,5170564.0
+196,Obi Toppin,New York Knicks,5105160.0
+197,Franz Wagner,Orlando Magic,5007840.0
+198,Josh Jackson,Sacramento Kings,5005350.0
+199,Kris Dunn,Portland Trail Blazers,5005350.0
+200,Kendrick Nunn,Washington Wizards,5000000.0
+201,JaVale McGee,Phoenix Suns,5000000.0
+202,Robin Lopez,Orlando Magic,5000000.0
+203,Dante Exum,Dallas Mavericks,5000000.0
+204,Lou Williams,Atlanta Hawks,5000000.0
+205,Rui Hachimura,Washington Wizards,4916160.0
+206,Garrett Temple,New Orleans Pelicans,4910000.0
+207,Cory Joseph,Detroit Pistons,4910000.0
+208,Taj Gibson,New York Knicks,4910000.0
+209,Torrey Craig,Phoenix Suns,4878049.0
+210,Bruce Brown,Brooklyn Nets,4736102.0
+211,Deni Avdija,Washington Wizards,4692840.0
+212,Donte DiVincenzo,Sacramento Kings,4675830.0
+213,Cam Reddish,New York Knicks,4670160.0
+214,David Nwaba,Houston Rockets,4650000.0
+215,Furkan Korkmaz,Philadelphia 76ers,4629630.0
+216,Davion Mitchell,Sacramento Kings,4603320.0
+217,Ish Smith,Washington Wizards,4500000.0
+218,Bryn Forbes,Denver Nuggets,4500000.0
+219,Jeff Green,Denver Nuggets,4500000.0
+220,Jalen Smith,Indiana Pacers,4458000.0
+221,Lonnie Walker IV,San Antonio Spurs,4447896.0
+222,Cameron Johnson,Phoenix Suns,4437000.0
+223,Ziaire Williams,Memphis Grizzlies,4373040.0
+224,Bobby Portis,Milwaukee Bucks,4347600.0
+225,Maurice Harkless,Sacramento Kings,4347600.0
+226,Kevin Huerter,Atlanta Hawks,4253357.0
+227,Devin Vassell,San Antonio Spurs,4235160.0
+228,P.J. Washington,Charlotte Hornets,4215120.0
+229,James Bouknight,Charlotte Hornets,4154400.0
+230,Willie Cauley-Stein,Philadelphia 76ers,4100000.0
+231,Josh Okogie,Minnesota Timberwolves,4087904.0
+232,Grayson Allen,Milwaukee Bucks,4054695.0
+233,Jarred Vanderbilt,Minnesota Timberwolves,4050000.0
+234,Tyrese Haliburton,Indiana Pacers,4023600.0
+235,Chandler Hutchison,Phoenix Suns,4019459.0
+236,Tyler Herro,Miami Heat,4004280.0
+237,Gorgui Dieng,Atlanta Hawks,4000000.0
+238,Terence Davis,Sacramento Kings,4000000.0
+239,Dorian Finney-Smith,Dallas Mavericks,4000000.0
+240,George Hill,Milwaukee Bucks,4000000.0
+241,Aaron Holiday,Phoenix Suns,3980551.0
+242,Joshua Primo,San Antonio Spurs,3946800.0
+243,Jake Layman,Minnesota Timberwolves,3940185.0
+244,Anfernee Simons,Portland Trail Blazers,3938818.0
+245,Justise Winslow,Portland Trail Blazers,3902439.0
+246,Kira Lewis Jr.,New Orleans Pelicans,3822240.0
+247,Romeo Langford,San Antonio Spurs,3804360.0
+248,Landry Shamet,Phoenix Suns,3768342.0
+249,Chris Duarte,Indiana Pacers,3749400.0
+250,Alex Len,Sacramento Kings,3732000.0
+251,Gabriel Deck,Oklahoma City Thunder,3676852.0
+252,Robert Williams III,Boston Celtics,3661976.0
+253,Aaron Nesmith,Boston Celtics,3631200.0
+254,Sekou Doumbouya,Los Angeles Lakers,3613680.0
+255,Moses Moody,Golden State Warriors,3562200.0
+256,Boban Marjanovic,Dallas Mavericks,3500000.0
+257,Cole Anthony,Orlando Magic,3449400.0
+258,Corey Kispert,Washington Wizards,3383640.0
+259,Mike Muscala,Oklahoma City Thunder,3365385.0
+260,Michael Carter-Williams,Orlando Magic,3300000.0
+261,Georges Niang,Philadelphia 76ers,3300000.0
+262,Chuma Okeke,Orlando Magic,3277080.0
+263,Isaiah Stewart,Detroit Pistons,3277080.0
+264,Nickeil Alexander-Walker,Utah Jazz,3261480.0
+265,Alperen Sengun,Houston Rockets,3214680.0
+266,Nicolas Batum,LA Clippers,3170029.0
+267,Trey Burke,Dallas Mavericks,3150000.0
+268,Aleksej Pokusevski,Oklahoma City Thunder,3113160.0
+269,Goga Bitadze,Indiana Pacers,3098400.0
+270,Trey Murphy III,New Orleans Pelicans,3053760.0
+271,Frank Jackson,Detroit Pistons,3000000.0
+272,Sterling Brown,Dallas Mavericks,3000000.0
+273,Luka Samanic,Utah Jazz,2959080.0
+274,Josh Green,Dallas Mavericks,2957520.0
+275,Tre Mann,Oklahoma City Thunder,2901240.0
+276,Matisse Thybulle,Philadelphia 76ers,2840160.0
+277,Saddiq Bey,Detroit Pistons,2824320.0
+278,Kai Jones,Charlotte Hornets,2770560.0
+279,Brandon Clarke,Memphis Grizzlies,2726880.0
+280,Precious Achiuwa,Toronto Raptors,2711280.0
+281,Marc Gasol,Memphis Grizzlies,2692991.0
+282,Anthony Tolliver,New Orleans Pelicans,2692991.0
+283,Jalen Johnson,Atlanta Hawks,2659580.0
+284,Grant Williams,Boston Celtics,2617800.0
+285,Tyrese Maxey,Philadelphia 76ers,2602920.0
+286,Keon Johnson,Portland Trail Blazers,2553120.0
+287,Darius Bazley,Oklahoma City Thunder,2513040.0
+288,Trey Lyles,Sacramento Kings,2500000.0
+289,Zeke Nnaji,Denver Nuggets,2498760.0
+290,Isaiah Jackson,Indiana Pacers,2451240.0
+291,Ty Jerome,Oklahoma City Thunder,2412840.0
+292,Leandro Bolmaro,Minnesota Timberwolves,2353320.0
+293,Usman Garuba,Houston Rockets,2353320.0
+294,Willy Hernangomez,New Orleans Pelicans,2327220.0
+295,Edmond Sumner,Charlotte Hornets,2320000.0
+296,Nassir Little,Portland Trail Blazers,2316240.0
+297,R.J. Hampton,Orlando Magic,2303040.0
+298,Josh Christopher,Houston Rockets,2259240.0
+299,Dylan Windler,Cleveland Cavaliers,2239200.0
+300,Immanuel Quickley,New York Knicks,2210640.0
+301,John Konchar,Memphis Grizzlies,2200000.0
+302,Quentin Grimes,New York Knicks,2168760.0
+303,Jordan Poole,Golden State Warriors,2161440.0
+304,Bol Bol,Denver Nuggets,2161152.0
+305,Keldon Johnson,San Antonio Spurs,2145720.0
+306,Payton Pritchard,Boston Celtics,2137440.0
+307,Jahlil Okafor,Indiana Pacers,2130023.0
+308,Bones Hyland,Denver Nuggets,2096880.0
+309,Udoka Azubuike,Utah Jazz,2075880.0
+310,Jaden McDaniels,Minnesota Timberwolves,2063280.0
+311,Malachi Flynn,Toronto Raptors,2048040.0
+312,Cam Thomas,Brooklyn Nets,2036280.0
+313,Desmond Bane,Memphis Grizzlies,2033160.0
+314,Jaden Springer,Philadelphia 76ers,2023800.0
+315,Day'Ron Sharpe,Brooklyn Nets,2009040.0
+316,Kenrich Williams,Oklahoma City Thunder,2000000.0
+317,Theo Maledon,Oklahoma City Thunder,2000000.0
+318,Abdel Nader,Phoenix Suns,2000000.0
+319,Jordan McLaughlin,Minnesota Timberwolves,2000000.0
+320,Jeremiah Robinson-Earl,Oklahoma City Thunder,2000000.0
+321,Garrison Mathews,Houston Rockets,2000000.0
+322,Santi Aldama,Memphis Grizzlies,1994520.0
+323,Damian Jones,Sacramento Kings,1977011.0
+324,Jontay Porter,Toronto Raptors,1950000.0
+325,Denzel Valentine,Utah Jazz,1939350.0
+326,PJ Dozier,Denver Nuggets,1910860.0
+327,Damion Lee,Golden State Warriors,1910860.0
+328,Killian Tillie,Memphis Grizzlies,1901625.0
+329,Shake Milton,Philadelphia 76ers,1846738.0
+330,Wes Iwundu,Atlanta Hawks,1824003.0
+331,Mitchell Robinson,New York Knicks,1802057.0
+332,Jalen Brunson,Dallas Mavericks,1802057.0
+333,Cody Martin,Charlotte Hornets,1782621.0
+334,Mychal Mulder,Miami Heat,1782621.0
+335,Jalen McDaniels,Charlotte Hornets,1782621.0
+336,Luguentz Dort,Oklahoma City Thunder,1782621.0
+337,KZ Okpala,Miami Heat,1782621.0
+338,Miye Oni,Utah Jazz,1782621.0
+339,Isaiah Roby,Oklahoma City Thunder,1782621.0
+340,Nic Claxton,Brooklyn Nets,1782621.0
+341,Naz Reid,Minnesota Timberwolves,1782621.0
+342,Eric Paschall,Utah Jazz,1782621.0
+343,Caleb Martin,Miami Heat,1782621.0
+344,Terance Mann,LA Clippers,1782621.0
+345,Yogi Ferrell,LA Clippers,1782621.0
+346,Kevin Porter Jr.,Houston Rockets,1782621.0
+347,Alen Smailagic,Golden State Warriors,1782621.0
+348,Jaylen Nowell,Minnesota Timberwolves,1782621.0
+349,Carsen Edwards,Detroit Pistons,1782621.0
+350,Vlatko Cancar,Denver Nuggets,1782621.0
+351,Daniel Gafford,Washington Wizards,1782621.0
+352,Dean Wade,Cleveland Cavaliers,1782621.0
+353,Bruno Fernando,Houston Rockets,1782621.0
+354,Yuta Watanabe,Toronto Raptors,1762796.0
+355,Drew Eubanks,Portland Trail Blazers,1762796.0
+356,Khyri Thomas,Houston Rockets,1762796.0
+357,Chimezie Metu,Sacramento Kings,1762796.0
+358,Moritz Wagner,Orlando Magic,1729217.0
+359,Keita Bates-Diop,San Antonio Spurs,1729217.0
+360,Svi Mykhailiuk,Toronto Raptors,1729217.0
+361,Paul Watson,Oklahoma City Thunder,1701593.0
+362,Juan Toscano-Anderson,Golden State Warriors,1701593.0
+363,Charlie Brown Jr.,Philadelphia 76ers,1701593.0
+364,Tyler Cook,Chicago Bulls,1701593.0
+365,Kelan Martin,Boston Celtics,1701593.0
+366,Oshae Brissett,Indiana Pacers,1701593.0
+367,Mfiondu Kabengele,Boston Celtics,1701593.0
+368,Herbert Jones,New Orleans Pelicans,1700000.0
+369,Frank Ntilikina,Dallas Mavericks,1669178.0
+370,Victor Oladipo,Miami Heat,1669178.0
+371,Isaac Bonga,Toronto Raptors,1669178.0
+372,Sam Dekker,Toronto Raptors,1669178.0
+373,Jarrell Brantley,Utah Jazz,1669178.0
+374,Otto Porter Jr.,Golden State Warriors,1669178.0
+375,Hassan Whiteside,Utah Jazz,1669178.0
+376,Malik Monk,Los Angeles Lakers,1669178.0
+377,Kent Bazemore,Los Angeles Lakers,1669178.0
+378,Ben McLemore,Portland Trail Blazers,1669178.0
+379,Timothe Luwawu-Cabarrot,Atlanta Hawks,1669178.0
+380,Dewayne Dedmon,Miami Heat,1669178.0
+381,Paul Millsap,Philadelphia 76ers,1669178.0
+382,E'Twaun Moore,Orlando Magic,1669178.0
+383,Isaiah Hartenstein,LA Clippers,1669178.0
+384,Solomon Hill,Atlanta Hawks,1669178.0
+385,LaMarcus Aldridge,Brooklyn Nets,1669178.0
+386,Austin Rivers,Denver Nuggets,1669178.0
+387,Thanasis Antetokounmpo,Milwaukee Bucks,1669178.0
+388,Udonis Haslem,Miami Heat,1669178.0
+389,Gabe Vincent,Miami Heat,1669178.0
+390,Avery Bradley,Los Angeles Lakers,1669178.0
+391,Wayne Ellington,Los Angeles Lakers,1669178.0
+392,Trevor Ariza,Los Angeles Lakers,1669178.0
+393,Dwight Howard,Los Angeles Lakers,1669178.0
+394,Carmelo Anthony,Los Angeles Lakers,1669178.0
+395,Semi Ojeleye,LA Clippers,1669178.0
+396,Rodney Hood,LA Clippers,1669178.0
+397,James Johnson,Brooklyn Nets,1669178.0
+398,Frank Kaminsky,Phoenix Suns,1669178.0
+399,Gary Payton II,Golden State Warriors,1669178.0
+400,Rodney McGruder,Detroit Pistons,1669178.0
+401,Nemanja Bjelica,Golden State Warriors,1669178.0
+402,Andre Iguodala,Golden State Warriors,1669178.0
+403,Tony Bradley,Chicago Bulls,1669178.0
+404,Markieff Morris,Miami Heat,1669178.0
+405,Max Strus,Miami Heat,1669178.0
+406,Raul Neto,Washington Wizards,1669178.0
+407,Kevin Pangos,Cleveland Cavaliers,1669178.0
+408,Ed Davis,Cleveland Cavaliers,1669178.0
+409,Rajon Rondo,Cleveland Cavaliers,1669178.0
+410,Matt Thomas,Chicago Bulls,1669178.0
+411,Javonte Green,Chicago Bulls,1669178.0
+412,Andre Drummond,Brooklyn Nets,1669178.0
+413,Tony Snell,New Orleans Pelicans,1669178.0
+414,Jabari Parker,Boston Celtics,1669178.0
+415,Enes Freedom,Boston Celtics,1669178.0
+416,Blake Griffin,Brooklyn Nets,1669178.0
+417,Nick Richards,Charlotte Hornets,1517981.0
+418,Tyrell Terry,Memphis Grizzlies,1517981.0
+419,Lamar Stevens,Cleveland Cavaliers,1517981.0
+420,Jahmi'us Ramsey,Sacramento Kings,1517981.0
+421,Daniel Oturu,Toronto Raptors,1517981.0
+422,Jordan Nwora,Milwaukee Bucks,1517981.0
+423,Vernon Carey Jr.,Washington Wizards,1517981.0
+424,Caleb Homesley,Washington Wizards,1517981.0
+425,Anthony Gill,Washington Wizards,1517981.0
+426,Robert Woodard II,Sacramento Kings,1517981.0
+427,Isaiah Joe,Philadelphia 76ers,1517981.0
+428,Tre Jones,San Antonio Spurs,1517981.0
+429,Elijah Hughes,Portland Trail Blazers,1517981.0
+430,KJ Martin,Houston Rockets,1517981.0
+431,Paul Reed,Philadelphia 76ers,1517981.0
+432,Mamadi Diakite,Oklahoma City Thunder,1517981.0
+433,CJ Elleby,Portland Trail Blazers,1517981.0
+434,Elijah Bryant,Milwaukee Bucks,1517981.0
+435,Deividas Sirvydis,Detroit Pistons,1517981.0
+436,Jae'Sean Tate,Houston Rockets,1517981.0
+437,Sam Merrill,Memphis Grizzlies,1517981.0
+438,Naji Marshall,New Orleans Pelicans,1517981.0
+439,Xavier Tillman,Memphis Grizzlies,1517981.0
+440,Isaiah Todd,Washington Wizards,1500000.0
+441,Omer Yurtseven,Miami Heat,1489065.0
+442,Saben Lee,Detroit Pistons,1489065.0
+443,JT Thor,Charlotte Hornets,1250000.0
+444,Wesley Matthews,Milwaukee Bucks,1237494.0
+445,Alfonzo McKinnie,Chicago Bulls,1090007.0
+446,Jason Preston,Utah Jazz,1062303.0
+447,Isaiah Livers,Detroit Pistons,1057260.0
+448,Tristan Thompson,Chicago Bulls,1000000.0
+449,Marquese Chriss,Dallas Mavericks,958529.0
+450,Duane Washington Jr.,Indiana Pacers,950000.0
+451,Jared Butler,Utah Jazz,925258.0
+452,Georgios Kalaitzakis,Oklahoma City Thunder,925258.0
+453,Charles Bassey,Philadelphia 76ers,925258.0
+454,Dalano Banton,Toronto Raptors,925258.0
+455,Miles McBride,New York Knicks,925258.0
+456,Luka Garza,Detroit Pistons,925258.0
+457,Austin Reaves,Los Angeles Lakers,925258.0
+458,Brandon Boston,LA Clippers,925258.0
+459,Jock Landale,San Antonio Spurs,925258.0
+460,Greg Brown III,Portland Trail Blazers,925258.0
+461,Marko Simonovic,Chicago Bulls,925258.0
+462,Ayo Dosunmu,Chicago Bulls,925258.0
+463,Vit Krejci,Oklahoma City Thunder,925258.0
+464,Stanley Johnson,Los Angeles Lakers,888616.0
+465,Bismack Biyombo,Phoenix Suns,863368.0
+466,Lance Stephenson,Indiana Pacers,642729.0
+467,Daishen Nix,Houston Rockets,612000.0
+468,Terry Taylor,Indiana Pacers,600000.0
+469,Danuel House Jr.,Utah Jazz,565986.0
+470,Luke Kornet,Boston Celtics,565986.0
+471,Keifer Sykes,Indiana Pacers,558345.0
+472,Ryan Arcidiacono,New York Knicks,546800.0
+473,DeAndre' Bembry,Milwaukee Bucks,518021.0
+474,Goran Dragic,Brooklyn Nets,460463.0
+475,Jevon Carter,Milwaukee Bucks,441277.0
+476,Trendon Watford,Portland Trail Blazers,436482.0
+477,Nik Stauskas,Boston Celtics,432536.0
+478,DeMarcus Cousins,Denver Nuggets,431684.0
+479,D.J. Augustin,Los Angeles Lakers,393312.0
+480,DeAndre Jordan,Philadelphia 76ers,374126.0
+481,Devontae Cacok,San Antonio Spurs,364353.0
+482,Sam Hauser,Boston Celtics,313737.0
+483,Haywood Highsmith,Miami Heat,290967.0
+484,Malik Fitts,Boston Celtics,231062.0
+485,Joe Wieskamp,San Antonio Spurs,202068.0
+486,Isaiah Thomas,Charlotte Hornets,191860.0
+487,Amir Coffey,LA Clippers,153488.0
+488,Jose Alvarado,New Orleans Pelicans,150000.0
+489,Armoni Brooks,Toronto Raptors,136926.0
+490,Devin Cannady,Orlando Magic,100000.0
+491,Luca Vildoza,Milwaukee Bucks,42789.0
+492,Rayjon Tucker,Milwaukee Bucks,28779.0
+493,Juwan Morgan,Toronto Raptors,19816.0
+494,Moses Brown,Cleveland Cavaliers,19186.0
+495,Xavier Sneed,Utah Jazz,8558.0
+496,Kessler Edwards,Brooklyn Nets,5318.0
+497,Ish Wainright,Phoenix Suns,5318.0

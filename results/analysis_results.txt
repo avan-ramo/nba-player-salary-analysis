@@ -1,0 +1,118 @@
+
+Processing season 2021-2022...
+Season 2021-2022 Results:
+  Mean Squared Error (MSE): 27802565461033.99
+  R-squared: 0.7113
+
+Processing season 2022-2023...
+Season 2022-2023 Results:
+  Mean Squared Error (MSE): 32411489192373.20
+  R-squared: 0.7137
+
+Processing season 2023-2024...
+Season 2023-2024 Results:
+  Mean Squared Error (MSE): 36715543317910.41
+  R-squared: 0.7387
+
+Average Results Across All Years
+Top Correlations with Salary:
+PTS      0.7414
+FG       0.7340
+FGA      0.7098
+FT       0.6872
+2PA      0.6843
+2P       0.6794
+FTA      0.6776
+TOV      0.6551
+VORP     0.6524
+MP       0.6497
+AST      0.5982
+WS       0.5972
+GS       0.5839
+OBPM     0.5825
+DRB      0.5791
+OWS      0.5654
+USG%     0.5489
+DWS      0.5208
+PER      0.5191
+BPM      0.5158
+TRB      0.5058
+STL      0.4744
+3P       0.4729
+3PA      0.4710
+AST%     0.4379
+PF       0.4038
+Age      0.3599
+WS/48    0.3388
+BLK      0.2862
+G        0.2518
+ORB      0.2162
+FT%      0.2096
+TS%      0.1944
+FTr      0.1782
+DRB%     0.1369
+eFG%     0.1242
+FG%      0.1217
+ORB%    -0.1171
+3PAr    -0.1031
+DBPM     0.0987
+3P%      0.0977
+TOV%    -0.0470
+TRB%     0.0459
+2P%      0.0268
+BLK%    -0.0248
+STL%    -0.0015
+dtype: float64
+
+Learned Coefficients (Sorted):
+      Feature    Coefficient
+0       WS/48  23450535.8582
+1         FG%  15621483.9531
+2   Intercept  14296495.2307
+3         BPM   5813250.7605
+4         PTS   5042017.7260
+5         TRB   5022351.9842
+6         FGA   4616974.4175
+7         AST   2735903.0988
+8         BLK   2533116.4981
+9        TRB%   2395460.1126
+10         WS   1705260.1080
+11        STL    898920.8026
+12        Age    675385.1464
+13       STL%    528045.1688
+14       USG%    260058.3935
+15       TOV%     48177.4683
+16         GS     31811.2346
+17       BLK%    -74008.2144
+18          G    -83695.3708
+19         FG   -375429.5810
+20       AST%   -379656.8633
+21        TOV   -394579.5990
+22         MP   -519528.0980
+23        DWS   -551573.6455
+24        PER   -934964.5604
+25         PF   -970803.4959
+26         FT  -1034772.5261
+27       ORB%  -1256091.9658
+28        OWS  -1364261.3464
+29       DRB%  -1367134.1066
+30       3PAr  -1395488.9772
+31        FTr  -1412842.3616
+32        FTA  -1446139.2459
+33         3P  -1486386.1738
+34       VORP  -2011601.8742
+35        FT%  -2239127.3115
+36         2P  -3543446.6680
+37        DRB  -3595211.8990
+38        2P%  -3998514.9662
+39       eFG%  -4527578.3499
+40        ORB  -4549226.0388
+41       OBPM  -4989224.5728
+42       DBPM  -5459824.3802
+43        3P%  -6070544.7230
+44        2PA  -6828552.4569
+45        3PA  -8217142.2476
+46        TS% -27253130.4021
+
+Average Mean Squared Error (MSE): 32309865990439.20
+Average R-squared: 0.7212
